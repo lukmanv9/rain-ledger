@@ -22,7 +22,7 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url)); // Rain Ledger root
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output'; // dossier destination
 
-mkdirSync(out, { recursive: true });
+mkdirSync(out, { recursive: true }); // Rain Ledger
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
 if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
